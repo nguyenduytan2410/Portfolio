@@ -8,16 +8,16 @@ export function AboutBento() {
   const { personal, stats, education, ui } = data;
 
   return (
-    <section id="about" className="py-16 sm:py-24 border-t border-zinc-200/80 dark:border-white/[0.06]">
+    <section id="about" className="py-12 sm:py-16 lg:py-24 border-t border-zinc-200/80 dark:border-white/[0.06]">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         {/* Section Header */}
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 sm:mb-12">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 sm:mb-12">
           <div>
             <div className="inline-flex items-center gap-1.5 rounded-full border border-zinc-200 bg-white px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-cyan-600 shadow-sm dark:border-white/10 dark:bg-white/[0.04] dark:text-cyan-400 dark:shadow-none mb-3">
               <Sparkles className="h-3 w-3" />
               <span>{ui.about.badge}</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-zinc-950 dark:text-white">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-zinc-950 dark:text-white">
               {ui.about.heading}
             </h2>
           </div>
@@ -29,7 +29,7 @@ export function AboutBento() {
         {/* Bento Grid */}
         <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-12 gap-4">
           {/* Card 1: Main Bio */}
-          <div className="md:col-span-2 lg:col-span-5 rounded-3xl border border-zinc-200/80 bg-white/90 p-6 sm:p-8 shadow-sm dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] relative overflow-hidden flex flex-col justify-between group hover:border-zinc-300 dark:hover:border-white/20 transition-all">
+          <div className="md:col-span-2 lg:col-span-5 rounded-2xl sm:rounded-3xl border border-zinc-200/80 bg-white/90 p-5 sm:p-6 lg:p-8 shadow-sm dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] relative overflow-hidden flex flex-col justify-between group hover:border-zinc-300 dark:hover:border-white/20 transition-all">
             <div className="pointer-events-none absolute -top-12 -right-12 h-44 w-44 rounded-full bg-cyan-500/10 blur-3xl group-hover:bg-cyan-500/15 transition-colors" />
             <div>
               <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-cyan-600 dark:text-cyan-400 mb-3">
@@ -57,7 +57,7 @@ export function AboutBento() {
           </div>
 
           {/* Card 2: Current Work & Work Location */}
-          <div className="md:col-span-1 lg:col-span-3 rounded-3xl border border-zinc-200/80 bg-white/90 p-6 shadow-sm dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] flex flex-col justify-between group hover:border-zinc-300 dark:hover:border-white/20 transition-all">
+          <div className="md:col-span-1 lg:col-span-3 rounded-2xl sm:rounded-3xl border border-zinc-200/80 bg-white/90 p-5 sm:p-6 shadow-sm dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] flex flex-col justify-between group hover:border-zinc-300 dark:hover:border-white/20 transition-all">
             <div>
               <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-blue-600 dark:text-blue-400 mb-3">
                 <MapPin className="h-4 w-4" />
@@ -102,7 +102,7 @@ export function AboutBento() {
           </div>
 
           {/* Card 3: Education */}
-          <div className="md:col-span-1 lg:col-span-4 rounded-3xl border border-zinc-200/80 bg-white/90 p-6 shadow-sm dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] flex flex-col justify-between group hover:border-zinc-300 dark:hover:border-white/20 transition-all">
+          <div className="md:col-span-1 lg:col-span-4 rounded-2xl sm:rounded-3xl border border-zinc-200/80 bg-white/90 p-5 sm:p-6 shadow-sm dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] flex flex-col justify-between group hover:border-zinc-300 dark:hover:border-white/20 transition-all">
             <div>
               <div className="flex items-center gap-2 text-xs font-semibold uppercase tracking-wider text-purple-600 dark:text-purple-400 mb-4">
                 <GraduationCap className="h-4 w-4" />
@@ -144,16 +144,16 @@ export function AboutBento() {
           </div>
 
           {/* Row 2: 4 Bento Stat Cards */}
-          <div className="md:col-span-2 lg:col-span-12 grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-4">
+          <div className="md:col-span-2 lg:col-span-12 grid grid-cols-2 lg:grid-cols-4 gap-3 sm:gap-4">
             {stats.map((item, idx) => (
               <div
                 key={idx}
-                className="flex flex-col justify-center rounded-2xl border border-zinc-200/80 bg-white/80 p-5 shadow-sm hover:border-zinc-300 hover:bg-white dark:border-white/[0.08] dark:bg-zinc-900/40 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)] dark:hover:bg-zinc-900/70 dark:hover:border-white/15 transition-all"
+                className="flex flex-col justify-center rounded-2xl border border-zinc-200/80 bg-white/80 p-4 sm:p-5 shadow-sm hover:border-zinc-300 hover:bg-white dark:border-white/[0.08] dark:bg-zinc-900/40 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)] dark:hover:bg-zinc-900/70 dark:hover:border-white/15 transition-all"
               >
-                <div className="text-2xl xl:text-[28px] font-bold tracking-tight text-zinc-950 dark:text-white whitespace-nowrap">
+                <div className="text-lg sm:text-2xl xl:text-[28px] font-bold tracking-tight text-zinc-950 dark:text-white whitespace-nowrap">
                   {item.value}
                 </div>
-                <div className="mt-1 text-xs font-medium text-zinc-500 dark:text-zinc-400">
+                <div className="mt-1 text-[11px] sm:text-xs font-medium text-zinc-500 dark:text-zinc-400">
                   {item.label}
                 </div>
               </div>
@@ -161,7 +161,7 @@ export function AboutBento() {
           </div>
 
           {/* Row 3: Architecture & Focus Card */}
-          <div className="md:col-span-2 lg:col-span-12 rounded-3xl border border-zinc-200/80 bg-gradient-to-r from-white via-zinc-50/80 to-white p-6 shadow-sm dark:border-white/[0.08] dark:from-zinc-900/70 dark:via-zinc-900/50 dark:to-zinc-900/70 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
+          <div className="md:col-span-2 lg:col-span-12 rounded-2xl sm:rounded-3xl border border-zinc-200/80 bg-gradient-to-r from-white via-zinc-50/80 to-white p-5 sm:p-6 shadow-sm dark:border-white/[0.08] dark:from-zinc-900/70 dark:via-zinc-900/50 dark:to-zinc-900/70 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] flex flex-col sm:flex-row items-start sm:items-center justify-between gap-4">
             <div className="flex items-center gap-3.5">
               <div className="flex h-10 w-10 shrink-0 items-center justify-center rounded-2xl border border-zinc-200 bg-zinc-100 text-cyan-600 dark:border-white/10 dark:bg-white/[0.05] dark:text-cyan-400">
                 <Layers className="h-5 w-5" />

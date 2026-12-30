@@ -9,7 +9,7 @@ export function Hero() {
   const { personal, ui } = data;
 
   return (
-    <section className="relative overflow-hidden bg-dot-grid pt-14 pb-16 sm:pt-20 sm:pb-24">
+    <section className="relative overflow-hidden bg-dot-grid pt-10 pb-14 sm:pt-16 sm:pb-20 lg:pt-20 lg:pb-24">
       {/* Radial Mask & Top Spotlight */}
       <div
         aria-hidden="true"
@@ -63,24 +63,24 @@ export function Hero() {
           </div>
 
           {/* Main Heading */}
-          <h1 className="max-w-4xl text-4xl sm:text-6xl lg:text-7xl font-bold tracking-tight text-zinc-950 dark:text-white">
+          <h1 className="max-w-4xl text-3xl sm:text-5xl lg:text-7xl font-bold tracking-tight text-zinc-950 dark:text-white">
             {personal.name}
           </h1>
 
-          <p className="mt-3 text-lg sm:text-2xl font-medium bg-gradient-to-r from-cyan-600 via-sky-600 to-indigo-600 dark:from-cyan-400 dark:via-sky-300 dark:to-indigo-400 bg-clip-text text-transparent">
+          <p className="mt-2.5 sm:mt-3 text-base sm:text-xl lg:text-2xl font-medium bg-gradient-to-r from-cyan-600 via-sky-600 to-indigo-600 dark:from-cyan-400 dark:via-sky-300 dark:to-indigo-400 bg-clip-text text-transparent">
             {personal.title}
           </p>
 
           {/* Tagline */}
-          <p className="mt-4 max-w-2xl text-sm sm:text-base text-zinc-600 dark:text-zinc-400 leading-relaxed">
+          <p className="mt-3.5 sm:mt-4 max-w-2xl text-sm sm:text-base text-zinc-600 dark:text-zinc-400 leading-relaxed">
             {personal.tagline}
           </p>
 
           {/* CTA Buttons */}
-          <div className="mt-8 flex flex-wrap items-center justify-center gap-3">
+          <div className="mt-7 sm:mt-8 grid w-full max-w-sm grid-cols-2 gap-2.5 sm:flex sm:w-auto sm:max-w-none sm:flex-wrap sm:items-center sm:justify-center sm:gap-3">
             <a
               href="#projects"
-              className="inline-flex items-center gap-2 rounded-full bg-zinc-900 px-6 py-3 text-sm font-semibold text-white shadow-md hover:bg-zinc-800 dark:bg-white dark:text-zinc-950 dark:shadow-lg dark:shadow-white/10 dark:hover:bg-zinc-200 transition-all active:scale-95"
+              className="col-span-2 inline-flex items-center justify-center gap-2 rounded-full bg-zinc-900 px-6 py-3 text-sm font-semibold text-white shadow-md hover:bg-zinc-800 dark:bg-white dark:text-zinc-950 dark:shadow-lg dark:shadow-white/10 dark:hover:bg-zinc-200 transition-all active:scale-95"
             >
               <span>{ui.hero.exploreProjects}</span>
               <ArrowRight className="h-4 w-4" />
@@ -90,9 +90,9 @@ export function Hero() {
               href={personal.cvFrontendUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-5 py-3 text-sm font-medium text-zinc-900 shadow-sm hover:bg-zinc-100 hover:border-zinc-300 dark:border-white/15 dark:bg-zinc-900/90 dark:text-white dark:hover:bg-zinc-800 dark:hover:border-white/25 transition-all active:scale-95"
+              className="inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-full border border-zinc-200 bg-white px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-medium text-zinc-900 shadow-sm hover:bg-zinc-100 hover:border-zinc-300 dark:border-white/15 dark:bg-zinc-900/90 dark:text-white dark:hover:bg-zinc-800 dark:hover:border-white/25 transition-all active:scale-95"
             >
-              <Download className="h-4 w-4 text-cyan-600 dark:text-cyan-400" />
+              <Download className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-cyan-600 dark:text-cyan-400" />
               <span>{ui.hero.cvFrontend}</span>
             </a>
 
@@ -100,15 +100,15 @@ export function Hero() {
               href={personal.cvAndroidUrl}
               target="_blank"
               rel="noreferrer"
-              className="inline-flex items-center gap-2 rounded-full border border-zinc-200 bg-white px-5 py-3 text-sm font-medium text-zinc-900 shadow-sm hover:bg-zinc-100 hover:border-zinc-300 dark:border-white/15 dark:bg-zinc-900/90 dark:text-white dark:hover:bg-zinc-800 dark:hover:border-white/25 transition-all active:scale-95"
+              className="inline-flex items-center justify-center gap-1.5 sm:gap-2 rounded-full border border-zinc-200 bg-white px-4 sm:px-5 py-2.5 sm:py-3 text-xs sm:text-sm font-medium text-zinc-900 shadow-sm hover:bg-zinc-100 hover:border-zinc-300 dark:border-white/15 dark:bg-zinc-900/90 dark:text-white dark:hover:bg-zinc-800 dark:hover:border-white/25 transition-all active:scale-95"
             >
-              <Download className="h-4 w-4 text-emerald-600 dark:text-emerald-400" />
+              <Download className="h-3.5 w-3.5 sm:h-4 sm:w-4 text-emerald-600 dark:text-emerald-400" />
               <span>{ui.hero.cvAndroid}</span>
             </a>
 
             <a
               href="#contact"
-              className="inline-flex items-center gap-2 rounded-full border border-zinc-200/80 bg-zinc-100/70 px-5 py-3 text-sm font-medium text-zinc-700 hover:text-zinc-950 hover:bg-zinc-200/70 dark:border-white/10 dark:bg-white/[0.03] dark:text-zinc-300 dark:hover:text-white dark:hover:bg-white/[0.08] transition-all"
+              className="col-span-2 inline-flex items-center justify-center gap-2 rounded-full border border-zinc-200/80 bg-zinc-100/70 px-5 py-2.5 sm:py-3 text-sm font-medium text-zinc-700 hover:text-zinc-950 hover:bg-zinc-200/70 dark:border-white/10 dark:bg-white/[0.03] dark:text-zinc-300 dark:hover:text-white dark:hover:bg-white/[0.08] transition-all"
             >
               <Mail className="h-4 w-4 text-zinc-500 dark:text-zinc-400" />
               <span>{ui.hero.contact}</span>

@@ -28,15 +28,15 @@ export function Contact() {
   };
 
   return (
-    <section id="contact" className="py-16 sm:py-24 border-t border-zinc-200/80 dark:border-white/[0.06]">
+    <section id="contact" className="py-12 sm:py-16 lg:py-24 border-t border-zinc-200/80 dark:border-white/[0.06]">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 sm:mb-12">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 sm:mb-12">
           <div>
             <div className="inline-flex items-center gap-1.5 rounded-full border border-zinc-200 bg-white px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-sky-600 shadow-sm dark:border-white/10 dark:bg-white/[0.04] dark:text-sky-400 dark:shadow-none mb-3">
               <MessageSquare className="h-3 w-3" />
               <span>{ui.contact.badge}</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-zinc-950 dark:text-white">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-zinc-950 dark:text-white">
               {ui.contact.heading}
             </h2>
           </div>
@@ -47,7 +47,7 @@ export function Contact() {
 
         <div className="grid grid-cols-1 lg:grid-cols-12 gap-5 items-stretch">
           {/* Left Bento Info Card (5 cols) */}
-          <div className="lg:col-span-5 rounded-3xl border border-zinc-200/80 bg-white/90 p-6 sm:p-8 shadow-sm dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] flex flex-col justify-between">
+          <div className="lg:col-span-5 rounded-2xl sm:rounded-3xl border border-zinc-200/80 bg-white/90 p-5 sm:p-6 lg:p-8 shadow-sm dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] flex flex-col justify-between">
             <div>
               <h3 className="text-xl font-semibold text-zinc-950 dark:text-white mb-2">
                 {ui.contact.directInfoTitle}
@@ -143,7 +143,7 @@ export function Contact() {
           </div>
 
           {/* Right Message Form Card (7 cols) */}
-          <div className="lg:col-span-7 rounded-3xl border border-zinc-200/80 bg-white/90 p-6 sm:p-8 shadow-sm dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)]">
+          <div className="lg:col-span-7 rounded-2xl sm:rounded-3xl border border-zinc-200/80 bg-white/90 p-5 sm:p-6 lg:p-8 shadow-sm dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)]">
             <h3 className="text-xl font-semibold text-zinc-950 dark:text-white mb-6">
               {ui.contact.formTitle}
             </h3>
@@ -181,7 +181,7 @@ export function Contact() {
                       id="name"
                       required
                       placeholder={ui.contact.namePlaceholder}
-                      className="w-full rounded-xl border border-zinc-200 bg-zinc-50 px-4 py-2.5 text-sm text-zinc-900 placeholder-zinc-400 focus:border-cyan-500 focus:bg-white focus:outline-none dark:border-white/10 dark:bg-zinc-950/70 dark:text-white dark:placeholder-zinc-600 dark:focus:border-cyan-500/60 dark:focus:bg-zinc-950 transition-all"
+                      className="w-full rounded-xl border border-zinc-200 bg-zinc-50 px-4 py-2.5 text-base sm:text-sm text-zinc-900 placeholder-zinc-400 focus:border-cyan-500 focus:bg-white focus:outline-none dark:border-white/10 dark:bg-zinc-950/70 dark:text-white dark:placeholder-zinc-600 dark:focus:border-cyan-500/60 dark:focus:bg-zinc-950 transition-all"
                     />
                   </div>
                   <div>
@@ -196,7 +196,7 @@ export function Contact() {
                       id="email"
                       required
                       placeholder={ui.contact.emailPlaceholder}
-                      className="w-full rounded-xl border border-zinc-200 bg-zinc-50 px-4 py-2.5 text-sm text-zinc-900 placeholder-zinc-400 focus:border-cyan-500 focus:bg-white focus:outline-none dark:border-white/10 dark:bg-zinc-950/70 dark:text-white dark:placeholder-zinc-600 dark:focus:border-cyan-500/60 dark:focus:bg-zinc-950 transition-all"
+                      className="w-full rounded-xl border border-zinc-200 bg-zinc-50 px-4 py-2.5 text-base sm:text-sm text-zinc-900 placeholder-zinc-400 focus:border-cyan-500 focus:bg-white focus:outline-none dark:border-white/10 dark:bg-zinc-950/70 dark:text-white dark:placeholder-zinc-600 dark:focus:border-cyan-500/60 dark:focus:bg-zinc-950 transition-all"
                     />
                   </div>
                 </div>
@@ -213,7 +213,7 @@ export function Contact() {
                     required
                     rows={5}
                     placeholder={ui.contact.messagePlaceholder}
-                    className="w-full rounded-xl border border-zinc-200 bg-zinc-50 px-4 py-2.5 text-sm text-zinc-900 placeholder-zinc-400 focus:border-cyan-500 focus:bg-white focus:outline-none dark:border-white/10 dark:bg-zinc-950/70 dark:text-white dark:placeholder-zinc-600 dark:focus:border-cyan-500/60 dark:focus:bg-zinc-950 transition-all resize-none"
+                    className="w-full rounded-xl border border-zinc-200 bg-zinc-50 px-4 py-2.5 text-base sm:text-sm text-zinc-900 placeholder-zinc-400 focus:border-cyan-500 focus:bg-white focus:outline-none dark:border-white/10 dark:bg-zinc-950/70 dark:text-white dark:placeholder-zinc-600 dark:focus:border-cyan-500/60 dark:focus:bg-zinc-950 transition-all resize-none"
                   />
                 </div>
 

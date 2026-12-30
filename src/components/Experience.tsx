@@ -8,15 +8,15 @@ export function Experience() {
   const { experiences, education, certifications, ui } = data;
 
   return (
-    <section id="experience" className="py-16 sm:py-24 border-t border-zinc-200/80 dark:border-white/[0.06]">
+    <section id="experience" className="py-12 sm:py-16 lg:py-24 border-t border-zinc-200/80 dark:border-white/[0.06]">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
-        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-10 sm:mb-12">
+        <div className="flex flex-col sm:flex-row sm:items-end justify-between gap-4 mb-8 sm:mb-12">
           <div>
             <div className="inline-flex items-center gap-1.5 rounded-full border border-zinc-200 bg-white px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-emerald-600 shadow-sm dark:border-white/10 dark:bg-white/[0.04] dark:text-emerald-400 dark:shadow-none mb-3">
               <Briefcase className="h-3 w-3" />
               <span>{ui.experience.badge}</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-zinc-950 dark:text-white">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-zinc-950 dark:text-white">
               {ui.experience.heading}
             </h2>
           </div>
@@ -36,7 +36,7 @@ export function Experience() {
             {experiences.map((item) => (
               <div
                 key={item.id}
-                className="rounded-3xl border border-zinc-200/80 bg-white/90 p-6 shadow-sm hover:border-zinc-300 dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] dark:hover:border-white/20 transition-all"
+                className="rounded-2xl sm:rounded-3xl border border-zinc-200/80 bg-white/90 p-5 sm:p-6 shadow-sm hover:border-zinc-300 dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] dark:hover:border-white/20 transition-all"
               >
                 <div className="flex flex-wrap items-start justify-between gap-2 mb-2">
                   <div>
@@ -84,37 +84,39 @@ export function Experience() {
               <span>{ui.experience.educationTitle}</span>
             </h3>
 
-            {education.map((edu) => (
-              <div
-                key={edu.id}
-                className="rounded-3xl border border-zinc-200/80 bg-white/90 p-5 shadow-sm hover:border-zinc-300 dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] dark:hover:border-white/20 transition-all"
-              >
-                <div className="flex items-start justify-between gap-2">
-                  <h4 className="text-base font-semibold text-zinc-950 dark:text-white leading-snug">
-                    {edu.school}
-                  </h4>
-                </div>
-                <div className="text-xs font-medium text-purple-600 dark:text-purple-400 mt-1.5">
-                  {edu.degree} • {edu.major}
-                </div>
-                <div className="mt-2.5 flex flex-wrap items-center gap-2 text-xs text-zinc-500 dark:text-zinc-400">
-                  <span className="inline-flex items-center gap-1.5">
-                    <Calendar className="h-3 w-3 text-purple-600 dark:text-purple-400" />
-                    <span>{edu.yearRange}</span>
-                  </span>
-                  {edu.gpa && (
-                    <span className="inline-flex items-center rounded-full border border-purple-500/25 bg-purple-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-purple-700 dark:text-purple-300">
-                      {ui.about.gpaLabel}: {edu.gpa}
+            <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-1 gap-4">
+              {education.map((edu) => (
+                <div
+                  key={edu.id}
+                  className="rounded-2xl sm:rounded-3xl border border-zinc-200/80 bg-white/90 p-5 shadow-sm hover:border-zinc-300 dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] dark:hover:border-white/20 transition-all"
+                >
+                  <div className="flex items-start justify-between gap-2">
+                    <h4 className="text-base font-semibold text-zinc-950 dark:text-white leading-snug">
+                      {edu.school}
+                    </h4>
+                  </div>
+                  <div className="text-xs font-medium text-purple-600 dark:text-purple-400 mt-1.5">
+                    {edu.degree} • {edu.major}
+                  </div>
+                  <div className="mt-2.5 flex flex-wrap items-center gap-2 text-xs text-zinc-500 dark:text-zinc-400">
+                    <span className="inline-flex items-center gap-1.5">
+                      <Calendar className="h-3 w-3 text-purple-600 dark:text-purple-400" />
+                      <span>{edu.yearRange}</span>
                     </span>
-                  )}
+                    {edu.gpa && (
+                      <span className="inline-flex items-center rounded-full border border-purple-500/25 bg-purple-500/10 px-2.5 py-0.5 text-[11px] font-semibold text-purple-700 dark:text-purple-300">
+                        {ui.about.gpaLabel}: {edu.gpa}
+                      </span>
+                    )}
+                  </div>
+                  {edu.details.map((detail, idx) => (
+                    <p key={idx} className="mt-2.5 text-xs text-zinc-600 dark:text-zinc-300 leading-relaxed">
+                      {detail}
+                    </p>
+                  ))}
                 </div>
-                {edu.details.map((detail, idx) => (
-                  <p key={idx} className="mt-2.5 text-xs text-zinc-600 dark:text-zinc-300 leading-relaxed">
-                    {detail}
-                  </p>
-                ))}
-              </div>
-            ))}
+              ))}
+            </div>
 
             {/* Certifications Card */}
             <h3 className="text-sm font-semibold uppercase tracking-wider text-zinc-500 dark:text-zinc-400 px-1 pt-2 mb-2 flex items-center gap-2">
@@ -122,7 +124,7 @@ export function Experience() {
               <span>{ui.experience.certificationsTitle}</span>
             </h3>
 
-            <div className="rounded-3xl border border-zinc-200/80 bg-white/90 p-5 shadow-sm dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] space-y-4">
+            <div className="rounded-2xl sm:rounded-3xl border border-zinc-200/80 bg-white/90 p-5 shadow-sm dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] space-y-4">
               {certifications.map((cert, idx) => (
                 <div
                   key={idx}

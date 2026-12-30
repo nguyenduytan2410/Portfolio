@@ -95,16 +95,16 @@ export function Projects() {
   };
 
   return (
-    <section id="projects" className="py-16 sm:py-24 border-t border-zinc-200/80 dark:border-white/[0.06]">
+    <section id="projects" className="py-12 sm:py-16 lg:py-24 border-t border-zinc-200/80 dark:border-white/[0.06]">
       <div className="mx-auto max-w-6xl px-4 sm:px-6 lg:px-8">
         {/* Header + Filter Tabs */}
-        <div className="flex flex-col md:flex-row md:items-end justify-between gap-6 mb-10 sm:mb-12">
+        <div className="flex flex-col md:flex-row md:items-end justify-between gap-5 sm:gap-6 mb-8 sm:mb-12">
           <div>
             <div className="inline-flex items-center gap-1.5 rounded-full border border-zinc-200 bg-white px-3 py-1 text-[11px] font-semibold uppercase tracking-wider text-purple-600 shadow-sm dark:border-white/10 dark:bg-white/[0.04] dark:text-purple-400 dark:shadow-none mb-3">
               <FolderGit2 className="h-3 w-3" />
               <span>{ui.projects.badge}</span>
             </div>
-            <h2 className="text-3xl sm:text-4xl font-bold tracking-tight text-zinc-950 dark:text-white">
+            <h2 className="text-2xl sm:text-3xl lg:text-4xl font-bold tracking-tight text-zinc-950 dark:text-white">
               {ui.projects.heading}
             </h2>
             <p className="mt-2 text-sm text-zinc-600 dark:text-zinc-400 max-w-xl">
@@ -113,14 +113,14 @@ export function Projects() {
           </div>
 
           {/* Filter Pills */}
-          <div className="flex flex-wrap gap-1.5 rounded-2xl border border-zinc-200/80 bg-zinc-100/80 dark:border-white/[0.08] dark:bg-zinc-900/60 p-1.5 self-start md:self-auto">
+          <div className="flex max-w-full flex-nowrap overflow-x-auto sm:flex-wrap gap-1.5 rounded-2xl border border-zinc-200/80 bg-zinc-100/80 dark:border-white/[0.08] dark:bg-zinc-900/60 p-1.5 self-start md:self-auto">
             {categories.map((cat) => {
               const isActive = activeCategory === cat;
               return (
                 <button
                   key={cat}
                   onClick={() => setActiveCategory(cat)}
-                  className={`rounded-xl px-3.5 py-1.5 text-xs font-medium transition-all ${
+                  className={`shrink-0 whitespace-nowrap rounded-xl px-3 sm:px-3.5 py-1.5 text-xs font-medium transition-all ${
                     isActive
                       ? "bg-zinc-900 text-white shadow-sm dark:bg-white dark:text-zinc-950"
                       : "text-zinc-600 hover:text-zinc-950 hover:bg-white/80 dark:text-zinc-400 dark:hover:text-white dark:hover:bg-white/[0.06]"
@@ -143,20 +143,20 @@ export function Projects() {
             return (
               <div
                 key={project.id}
-                className="group rounded-3xl border border-zinc-200/80 bg-white/90 shadow-sm dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] overflow-hidden flex flex-col justify-between hover:border-zinc-300 dark:hover:border-white/20 transition-all duration-300"
+                className="group rounded-2xl sm:rounded-3xl border border-zinc-200/80 bg-white/90 shadow-sm dark:border-white/[0.08] dark:bg-zinc-900/50 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.06)] overflow-hidden flex flex-col justify-between hover:border-zinc-300 dark:hover:border-white/20 transition-all duration-300"
               >
                 {/* Consistent Category Header Bar */}
                 <div
                   className={`relative border-b border-zinc-200/70 dark:border-white/[0.06] bg-gradient-to-br ${getCategoryGradient(
                     project.category
-                  )} px-6 py-4 flex items-center justify-between`}
+                  )} px-4 py-3 sm:px-6 sm:py-4 flex flex-wrap items-center justify-between gap-2`}
                 >
-                  <div className="inline-flex items-center gap-2 rounded-full border border-zinc-200/80 bg-white/85 px-3 py-1 text-xs font-medium text-zinc-800 dark:border-white/10 dark:bg-zinc-950/70 dark:text-zinc-200 backdrop-blur-sm">
+                  <div className="inline-flex items-center gap-1.5 sm:gap-2 rounded-full border border-zinc-200/80 bg-white/85 px-2.5 sm:px-3 py-1 text-[11px] sm:text-xs font-medium text-zinc-800 dark:border-white/10 dark:bg-zinc-950/70 dark:text-zinc-200 backdrop-blur-sm">
                     {getCategoryIcon(project.category)}
                     <span>{ui.projects.categories[project.category]}</span>
                   </div>
 
-                  <div className="flex items-center gap-3 text-[11px] text-zinc-500 dark:text-zinc-400">
+                  <div className="flex items-center gap-2.5 sm:gap-3 text-[11px] text-zinc-500 dark:text-zinc-400">
                     <span className="inline-flex items-center gap-1">
                       <Calendar className="h-3 w-3" />
                       {project.period}
@@ -171,7 +171,7 @@ export function Projects() {
                 </div>
 
                 {/* Card Body */}
-                <div className="p-6 flex-1 flex flex-col justify-between">
+                <div className="p-4 sm:p-6 flex-1 flex flex-col justify-between">
                   <div>
                     {/* Title Row + Compact Corner Image Thumbnail */}
                     <div className="flex items-start justify-between gap-3">
@@ -179,7 +179,7 @@ export function Projects() {
                         <div className="text-xs font-medium text-zinc-500 mb-1">
                           {project.client}
                         </div>
-                        <h3 className="text-xl font-semibold tracking-tight text-zinc-950 group-hover:text-cyan-600 dark:text-white dark:group-hover:text-cyan-400 transition-colors">
+                        <h3 className="text-lg sm:text-xl font-semibold tracking-tight text-zinc-950 group-hover:text-cyan-600 dark:text-white dark:group-hover:text-cyan-400 transition-colors">
                           {project.title}
                         </h3>
                       </div>
@@ -196,7 +196,7 @@ export function Projects() {
                           }
                           title={ui.projects.viewGallery}
                           aria-label={`${ui.projects.viewGallery}: ${project.title}`}
-                          style={{ width: 92, height: 60 }}
+                          style={{ width: 84, height: 56 }}
                           className="group/thumb relative shrink-0 overflow-hidden rounded-xl border border-zinc-200 bg-white p-1 shadow-sm hover:border-cyan-500/60 hover:shadow-md dark:border-white/15 dark:hover:border-cyan-400/60 transition-all focus:outline-none focus:ring-2 focus:ring-cyan-500/60"
                         >
                           <img
@@ -295,11 +295,11 @@ export function Projects() {
           aria-modal="true"
           aria-label={galleryModal.title}
           onClick={() => setGalleryModal(null)}
-          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-4 sm:p-6 backdrop-blur-md"
+          className="fixed inset-0 z-50 flex items-center justify-center bg-black/80 p-2.5 sm:p-6 backdrop-blur-md"
         >
           <div
             onClick={(e) => e.stopPropagation()}
-            className="relative flex max-h-[92vh] w-full max-w-5xl flex-col overflow-hidden rounded-3xl border border-zinc-200 bg-white shadow-2xl dark:border-white/15 dark:bg-zinc-900"
+            className="relative flex max-h-[92dvh] w-full max-w-5xl flex-col overflow-hidden rounded-2xl sm:rounded-3xl border border-zinc-200 bg-white shadow-2xl dark:border-white/15 dark:bg-zinc-900"
           >
             {/* Modal Header */}
             <div className="flex items-center justify-between gap-4 border-b border-zinc-200/80 px-5 py-3.5 dark:border-white/10">

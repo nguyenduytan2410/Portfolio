@@ -43,26 +43,26 @@ export function Navbar() {
 
   return (
     <header className="sticky top-0 z-50 w-full border-b border-zinc-200/80 bg-white/80 dark:border-white/[0.08] dark:bg-zinc-950/75 backdrop-blur-xl transition-colors">
-      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between px-4 sm:px-6 lg:px-8">
+      <div className="mx-auto flex h-16 max-w-6xl items-center justify-between gap-2 px-4 sm:px-6 lg:px-8">
         {/* Brand */}
-        <Link href="/" className="flex items-center gap-2.5 group">
+        <Link href="/" className="flex min-w-0 items-center gap-2 sm:gap-2.5 group">
           <img
             src={personal.avatar}
             alt={personal.name}
-            className="h-8 w-8 rounded-full border border-zinc-200 dark:border-white/15 object-cover"
+            className="h-8 w-8 shrink-0 rounded-full border border-zinc-200 dark:border-white/15 object-cover"
           />
-          <div className="flex flex-col">
-            <span className="text-sm font-semibold tracking-tight text-zinc-900 dark:text-white group-hover:text-zinc-600 dark:group-hover:text-zinc-300 transition-colors">
+          <div className="flex min-w-0 flex-col">
+            <span className="truncate text-xs sm:text-sm font-semibold tracking-tight text-zinc-900 dark:text-white group-hover:text-zinc-600 dark:group-hover:text-zinc-300 transition-colors">
               {personal.name}
             </span>
-            <span className="text-[11px] text-zinc-500 hidden sm:block">
+            <span className="text-[11px] text-zinc-500 hidden sm:block truncate">
               @{personal.githubUsername}
             </span>
           </div>
         </Link>
 
         {/* Desktop Pill Nav */}
-        <nav className="hidden md:flex items-center gap-1 rounded-full border border-zinc-200/80 bg-zinc-100/80 dark:border-white/[0.08] dark:bg-white/[0.03] px-2 py-1 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)]">
+        <nav className="hidden lg:flex items-center gap-1 rounded-full border border-zinc-200/80 bg-zinc-100/80 dark:border-white/[0.08] dark:bg-white/[0.03] px-2 py-1 dark:shadow-[inset_0_1px_0_0_rgba(255,255,255,0.05)]">
           {navLinks.map((link) => (
             <Link
               key={link.href}
@@ -75,7 +75,7 @@ export function Navbar() {
         </nav>
 
         {/* Desktop Actions */}
-        <div className="hidden md:flex items-center gap-2">
+        <div className="hidden lg:flex shrink-0 items-center gap-2">
           {/* Theme Toggle */}
           <button
             type="button"
@@ -179,8 +179,8 @@ export function Navbar() {
           </a>
         </div>
 
-        {/* Mobile Controls: Theme Toggle + Language Toggle + Hamburger */}
-        <div className="flex md:hidden items-center gap-1.5">
+        {/* Mobile & Tablet Controls: Theme Toggle + Language Toggle + Hamburger */}
+        <div className="flex lg:hidden shrink-0 items-center gap-1.5">
           <button
             type="button"
             onClick={toggleTheme}
@@ -235,16 +235,16 @@ export function Navbar() {
         </div>
       </div>
 
-      {/* Mobile Drawer */}
+      {/* Mobile & Tablet Drawer */}
       {isOpen && (
-        <div className="md:hidden border-b border-zinc-200 bg-white/95 dark:border-white/10 dark:bg-zinc-950/95 px-4 pt-2 pb-5 backdrop-blur-2xl">
+        <div className="lg:hidden border-b border-zinc-200 bg-white/95 dark:border-white/10 dark:bg-zinc-950/95 px-4 sm:px-6 pt-2 pb-5 backdrop-blur-2xl">
           <nav className="flex flex-col space-y-1">
             {navLinks.map((link) => (
               <Link
                 key={link.href}
                 href={link.href}
                 onClick={() => setIsOpen(false)}
-                className="rounded-xl px-3 py-2.5 text-sm font-medium text-zinc-700 hover:bg-zinc-100 hover:text-zinc-950 dark:text-zinc-300 dark:hover:bg-white/[0.06] dark:hover:text-white transition-colors"
+                className="rounded-xl px-3 py-3 text-sm font-medium text-zinc-700 hover:bg-zinc-100 hover:text-zinc-950 dark:text-zinc-300 dark:hover:bg-white/[0.06] dark:hover:text-white transition-colors"
               >
                 {link.label}
               </Link>

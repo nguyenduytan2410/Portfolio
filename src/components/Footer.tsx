@@ -13,8 +13,8 @@ export function Footer() {
   }, []);
 
   return (
-    <footer className="border-t border-zinc-200/80 bg-white/60 dark:border-white/10 dark:bg-black/40 py-8 transition-colors">
-      <div className="mx-auto flex max-w-6xl flex-col sm:flex-row items-center justify-between gap-4 px-4 sm:px-6 lg:px-8 text-center sm:text-left">
+    <footer className="border-t border-zinc-200/80 bg-white/60 dark:border-white/10 dark:bg-black/40 py-6 sm:py-8 transition-colors">
+      <div className="mx-auto flex max-w-6xl flex-col sm:flex-row items-center justify-between gap-3 sm:gap-4 px-4 sm:px-6 lg:px-8 text-center sm:text-left">
         <div>
           <p className="text-sm font-semibold text-zinc-900 dark:text-white">
             {data.personal.name}
